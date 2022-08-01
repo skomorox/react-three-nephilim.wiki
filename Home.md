@@ -1,1 +1,1 @@
-Page is under construction
+Manager Page is under construction
